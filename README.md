@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # mo-518426-lean
 
 Standalone zero-import Lean `4.37.1` formalization of structural results and the infinite Fibonacci family for the equal-displacement binomial equation `C(n, k) = C(n - t, k + t)` from MathOverflow 518426 (`google-deepmind/formal-conjectures#12792`).
